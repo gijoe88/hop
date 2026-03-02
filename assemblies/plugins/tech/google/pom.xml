@@ -32,7 +32,7 @@
     <description />
 
     <properties>
-        <commons-vfs2.version>2.9.0</commons-vfs2.version>
+        <commons-vfs2.version>2.10.0</commons-vfs2.version>
         <google-api-sheets.version>v4-rev612-1.25.0</google-api-sheets.version>
         <google-api-drive.version>v3-rev197-1.25.0</google-api-drive.version>
         <google-api-services-analytics.version>v3-rev169-1.25.0</google-api-services-analytics.version>
@@ -76,12 +76,12 @@
         <dependency>
             <groupId>com.google.protobuf</groupId>
             <artifactId>protobuf-java-util</artifactId>
-            <version>3.21.9</version>
+            <version>4.34.0</version>
         </dependency>
         <dependency>
             <groupId>com.google.protobuf</groupId>
             <artifactId>protobuf-java</artifactId>
-            <version>3.21.9</version>
+            <version>4.34.0</version>
         </dependency>
         <dependency>
             <groupId>com.google.api.grpc</groupId>
